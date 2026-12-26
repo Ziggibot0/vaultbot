@@ -107,7 +107,7 @@ uvloop==0.22.1 ; platform_python_implementation != "PyPy" and sys_platform != "c
 watchfiles==1.2.0
 websockets==17.1
 yarl==1.24.5
-zipp==4.1.0 ; python_full_version < "3.12"
+zipp==4.1.2 ; python_full_version < "3.12"
 
 # ── Testing ──────────────────────────────────────────────────────────
 # pytest is a dev-only dep (see [project.optional-dependencies].dev in
